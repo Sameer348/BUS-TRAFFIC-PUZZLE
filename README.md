@@ -1,9 +1,13 @@
+<p align="center"><img src="store/AppIcon-1024.png" width="160" alt="Bus Rush app icon"></p>
+
 # Bus Rush: Traffic Puzzle
 
 A native iOS traffic puzzle game for iPhone and iPad, written in **Swift 6** with **SwiftUI** and **SpriteKit**.
 It has no ads, no tracking, no accounts and no in-app purchases, and it works completely offline.
 
 **Privacy Policy:** https://sameer348.github.io/BUS-TRAFFIC-PUZZLE/privacy.html
+
+**App icon (1024×1024, App Store):** [store/AppIcon-1024.png](store/AppIcon-1024.png)
 
 | iPhone | | | |
 |---|---|---|---|

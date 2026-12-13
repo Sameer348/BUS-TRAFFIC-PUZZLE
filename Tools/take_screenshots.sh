@@ -6,7 +6,7 @@ set -e
 cd "$(dirname "$0")/.."
 UDID="$1"; KIND="$2"
 APP="build/Build/Products/Debug-iphonesimulator/BusRush.app"
-BID="com.yourcompany.busrush"
+BID="com.libaasmahal.busrush"
 OUT="store/screenshots/$KIND"
 mkdir -p "$OUT"
 xcrun simctl install "$UDID" "$APP"
